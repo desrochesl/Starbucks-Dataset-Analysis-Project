@@ -14,12 +14,12 @@ Research Questions:
 
 ## **SELECTION OF DATA**
 The source of the dataset is
-Data Preview:\
+Data Preview:
 
 
 
 
-Cleaned Data:\
+Cleaned Data:
 
 
 ## **METHODS**
