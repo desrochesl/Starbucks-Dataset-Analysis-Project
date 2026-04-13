@@ -4,7 +4,6 @@
 - Luna DesRoches
 
 ## **INTRODUCTION**
-Why was the project undertaken?\
 The project was undertaken to analyze a collection of Starbucks Orders and make inferences about customers order trends. 
 \
 \
@@ -19,10 +18,10 @@ Hypothesis: Rewards Members spend more on average compared to Non-Members
 The source of the dataset is \
 Kaggle: [Starbucks Customer Ordering Patterns](https://www.kaggle.com/datasets/likithagedipudi/starbucks-customer-ordering-patterns) \
 Data Preview:
-![FIX WITH LOCAL VERSION!!!!](Images/Raw%20Data.png)
+![Raw Data](Images/Raw%20Data.png)
 Cleaned Data:
-![FIX WITH LOCAL VERSION](Images/Cleaned%20Data.png) \
-Cleaned by removing uneeded columns and converting the timestamp to Date Time format. 
+![Cleaned Data](Images/Cleaned%20Data.png) \
+Cleaned by removing uneeded columns and converting the "order_time" data type to Date Time format. 
 
 ## **METHODS**
 Analysis Tools:
@@ -36,20 +35,18 @@ Inference Tools:
 T-Tests
 
 ## **RESULTS**
-What answer was found to the research questions; what did the study find?\
-
-# What stores are the busiest/when are they the busiest? 
+### What stores are the busiest/when are they the busiest? 
 The busiest store is Store-238
-![IMAGE]()
+![Busiest Stores](Images/top_30_stores.png)
 
 Stores are the busiest at 8 am
-![IMAGE]()
+![Distribution by Hour](Images/order_distribution_by_hour.png)
 
-How much do people order from Starbucks on average?
+### How much do people order from Starbucks on average?
 Customers most commonly order ~$13 worth of products from Starbucks. 
-![IMAGE]()
+![Average Total Amount](Images/total_price_distribution.png)
 
-The hypothesis was found to be true. 
+### The hypothesis was found to be true. 
 Non-Members spend on average: $14.09
 Rewards Members spend on average: $15.72
 
