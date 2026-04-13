@@ -47,8 +47,10 @@ Customers most commonly order ~$13 worth of products from Starbucks.
 ![Average Total Amount](Images/total_price_distribution.png)
 
 ### The hypothesis was found to be true. 
-Non-Members spend on average: $14.09
+Non-Members spend on average: $14.09 \
 Rewards Members spend on average: $15.72
+
+![](Images/rewards_member_spend.png)
 
 ## **DISCUSSION**
 What might the answer imply and why does it matter?\
